@@ -13,11 +13,11 @@ Usage:
 
 Output:
     6_Distributions/Final_QA/Resident_Eval_Packets/
-        [name]/
+        Reviewer_11/
             grp_XXXX.pdf
             grp_YYYY.pdf
             ...
-        [name]/
+        Reviewer_12/
             ...
 """
 
